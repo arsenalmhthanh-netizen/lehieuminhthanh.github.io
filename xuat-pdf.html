@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xuất PDF Hồ sơ — Portfolio Kỹ thuật số Cá nhân</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="print-toolbar no-print">
+    <div class="print-toolbar-tips">
+      <strong>Bản tổng hợp chuẩn A4 để lưu PDF:</strong> Khi in, chọn <em>Lưu dưới dạng PDF (Save as PDF)</em>, khổ giấy <em>A4</em> và bật <em>Đồ họa nền (Background graphics)</em>.
+    </div>
+    <div class="print-toolbar-actions">
+      <a class="btn btn-outline" href="index.html">← Quay lại Website</a>
+      <button class="btn btn-primary" type="button" onclick="window.print()" style="background:#ffffff;color:#1b4332;">In / Lưu thành PDF</button>
+    </div>
+  </div>
+
+  <main class="print-sheet" id="print-mount"></main>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/render.js"></script>
+  <script>
+    window.PORTFOLIO_RENDER.renderPrintDossier();
+  </script>
+</body>
+</html>
