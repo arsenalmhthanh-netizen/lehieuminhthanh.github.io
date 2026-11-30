@@ -7,7 +7,7 @@ window.PORTFOLIO_DATA = {
     courseName: "Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo (VNU1001)",
     portfolioTitle: "Digital Portfolio — Lê Hiếu Minh Thành",
     academicYear: "2026 - 2027",
-    portfolioUrl: "[Chèn đường dẫn URL website sau khi xuất bản]",
+    portfolioUrl: "https://arsenalmhthanh-netizen.github.io/lehieuminhthanh.github.io/",
     lastUpdated: "30/11/2026",
     isDraftPlaceholder: false
   },
@@ -18,7 +18,7 @@ window.PORTFOLIO_DATA = {
     major: "Y Khoa (Lớp YB)",
     university: "Khoa Y Khoa",
     email: "chenglee (Discord) · Hiếu Minh Thành (Google Workspace)",
-    avatarUrl: "",
+    avatarUrl: "assets/avatar.jpg",
     tagline:
       "Sinh viên ngành Y Khoa hướng tới kỳ thi Bác sĩ nội trú, thông thạo ngoại ngữ (Anh – Trung), làm chủ kỹ năng số và mở rộng cơ hội trải nghiệm, làm việc quốc tế.",
     hobbies: [

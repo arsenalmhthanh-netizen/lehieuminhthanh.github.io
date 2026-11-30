@@ -43,10 +43,13 @@
     var footerEl = document.getElementById("site-footer");
 
     if (headerEl) {
+      var brandMarkHtml = data.profile.avatarUrl
+        ? '<img src="' + escapeHtml(data.profile.avatarUrl) + '" alt="' + escapeHtml(data.profile.fullName) + '">'
+        : escapeHtml(getInitials(data.profile.fullName));
       headerEl.innerHTML =
         '<div class="container header-inner">' +
         '  <a class="brand" href="index.html">' +
-        '    <span class="brand-mark">' + escapeHtml(getInitials(data.profile.fullName)) + "</span>" +
+        '    <span class="brand-mark">' + brandMarkHtml + "</span>" +
         '    <span class="brand-text">' +
         "      <strong>" + escapeHtml(data.meta.portfolioTitle) + "</strong>" +
         "      <span>" + escapeHtml(data.meta.courseName) + "</span>" +
@@ -633,7 +636,11 @@
         "  <p style='margin:0 0 10px;'><strong>Học phần:</strong> " + escapeHtml(data.meta.courseName) + "</p>" +
         "  <p style='margin:0 0 6px;'><strong>Sinh viên thực hiện:</strong> " + formatText(data.profile.fullName) + " — MSSV: " + formatText(data.profile.studentId) + "</p>" +
         "  <p style='margin:0 0 6px;'><strong>Ngành học:</strong> " + formatText(data.profile.major) + "</p>" +
-        "  <p style='margin:0 0 6px;'><strong>URL Website Portfolio:</strong> " + formatText(data.meta.portfolioUrl) + "</p>" +
+        "  <p style='margin:0 0 6px;'><strong>URL Website Portfolio:</strong> " +
+        (data.meta.portfolioUrl && /^https?:\/\//i.test(data.meta.portfolioUrl)
+          ? '<a href="' + escapeHtml(data.meta.portfolioUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(data.meta.portfolioUrl) + "</a>"
+          : formatText(data.meta.portfolioUrl)) +
+        "</p>" +
         "  <p style='margin:0;'><strong>Năm học:</strong> " + escapeHtml(data.meta.academicYear) + " · <strong>Ngày cập nhật:</strong> " + escapeHtml(data.meta.lastUpdated) + "</p>" +
         "</section>";
 
